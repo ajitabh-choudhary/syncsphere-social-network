@@ -1,0 +1,55 @@
+# =====================================================================
+# SYNCSPHERE SOCIAL NETWORK SAMPLE DATASET
+# =====================================================================
+# 
+# Profile Format:
+# ID | Name | Age | Occupation | Location | Interests (comma-separated)
+#
+# Friendship Format:
+# ID1 -- ID2
+#
+# Feel free to edit this file or add your own profiles and relationships.
+# Lines starting with '#' and empty lines are ignored by the parser.
+
+# Profiles Section
+# ---------------------------------------------------------------------
+# ID | Name | Age | Occupation | Location | Interests
+1 | Alice Smith | 28 | Software Engineer | San Francisco | coding, hiking, photography
+2 | Bob Jones | 32 | Product Manager | San Francisco | hiking, cooking, travel
+3 | Charlie Brown | 24 | UX Designer | New York | design, photography, music
+4 | Diana Prince | 30 | Data Scientist | Seattle | coding, reading, yoga
+5 | Ethan Wright | 29 | Marketing Lead | Boston | travel, running, music
+6 | Fiona Gallagher | 27 | Nurse | Boston | running, reading, cooking
+7 | George Miller | 35 | Chef | New York | cooking, wine, travel
+8 | Hannah Abbott | 26 | Writer | Seattle | reading, writing, yoga
+9 | Ian Malcolm | 45 | Mathematician | San Francisco | coding, reading, chess
+10 | Julia Roberts | 31 | Actress | New York | design, travel, yoga
+11 | Kevin Hart | 38 | Comedian | San Francisco | coding, gaming, photography
+12 | Laura Croft | 28 | Archaeologist | Chicago | gaming, baking, travel
+13 | Mike Tyson | 54 | Boxing Coach | Chicago | baking, chess, running
+14 | Nina Simone | 41 | Musician | London | art, travel, photography
+15 | Oscar Wilde | 39 | Playwright | London | art, gaming, travel
+
+# Friendships Section (Undirected relationships)
+# ---------------------------------------------------------------------
+# ID1 -- ID2
+1 -- 2
+1 -- 9
+1 -- 11
+2 -- 11
+9 -- 11
+3 -- 7
+3 -- 10
+7 -- 10
+5 -- 6
+5 -- 7
+6 -- 8
+4 -- 8
+4 -- 9
+8 -- 9
+12 -- 13
+12 -- 11
+13 -- 9
+14 -- 15
+14 -- 2
+15 -- 12

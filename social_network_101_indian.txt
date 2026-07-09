@@ -1,0 +1,432 @@
+# =====================================================================
+# SYNCSPHERE SOCIAL NETWORK SAMPLE DATASET
+# =====================================================================
+# Profile Format:
+# ID | Name | Age | Occupation | Location | Interests
+# Friendship Format:
+# ID1 -- ID2
+
+# Profiles Section
+1 | Rohan Sharma | 43 | Entrepreneur | Kochi | movies, football, cooking
+2 | Dev Chatterjee | 27 | Nurse | Jaipur | chess, gaming, travel
+3 | Harsh Patel | 23 | Doctor | Raipur | gaming, reading, football
+4 | Krishna Mishra | 33 | Accountant | Ahmedabad | art, coding, trekking
+5 | Sai Pandey | 40 | Mechanical Engineer | Mumbai | coding, gaming, art
+6 | Kavya Verma | 30 | Nurse | Ahmedabad | cricket, travel, cycling
+7 | Vivaan Singh | 26 | Marketing Manager | Jaipur | music, gaming, football
+8 | Nikhil Chatterjee | 28 | Accountant | Bengaluru | cycling, cricket, cooking
+9 | Isha Bose | 45 | Bank Manager | Ahmedabad | fitness, cricket, coding
+10 | Vivaan Mishra | 40 | Marketing Manager | Ahmedabad | coding, cricket, chess
+11 | Yash Mishra | 47 | Data Scientist | Delhi | gaming, cooking, cycling
+12 | Aditi Chatterjee | 26 | Bank Manager | Pune | football, coding, music
+13 | Riya Pandey | 32 | Software Engineer | Pune | photography, chess, cycling
+14 | Dev Sharma | 34 | Student | Pune | art, football, chess
+15 | Ankit Menon | 37 | Mechanical Engineer | Bhubaneswar | cooking, music, travel
+16 | Ananya Mukherjee | 29 | Data Scientist | Kolkata | movies, art, fitness
+17 | Karan Roy | 21 | Professor | Chennai | coding, football, movies
+18 | Ananya Gupta | 35 | Marketing Manager | Kochi | cycling, fitness, music
+19 | Sai Nair | 21 | Marketing Manager | Mumbai | cycling, music, cricket
+20 | Krishna Reddy | 39 | Doctor | Raipur | cycling, travel, gaming
+21 | Priya Bose | 23 | Entrepreneur | Bhopal | travel, movies, cycling
+22 | Ishaan Verma | 21 | Civil Engineer | Mumbai | gaming, trekking, movies
+23 | Simran Mishra | 38 | Marketing Manager | Chennai | football, photography, travel
+24 | Rohan Nair | 41 | Professor | Chennai | travel, photography, gaming
+25 | Sai Mishra | 24 | Mechanical Engineer | Raipur | photography, cooking, reading
+26 | Aman Bose | 49 | Nurse | Kochi | cricket, coding, cooking
+27 | Sneha Pandey | 39 | Civil Engineer | Mumbai | cricket, fitness, travel
+28 | Yash Singh | 36 | Student | Delhi | football, reading, cricket
+29 | Aditya Chatterjee | 48 | Data Scientist | Chennai | photography, music, cooking
+30 | Aman Singh | 46 | Marketing Manager | Bhubaneswar | photography, movies, chess
+31 | Harsh Gupta | 40 | Marketing Manager | Kolkata | trekking, cycling, fitness
+32 | Pooja Mukherjee | 29 | Entrepreneur | Raipur | cricket, music, photography
+33 | Simran Reddy | 23 | Entrepreneur | Mumbai | art, fitness, music
+34 | Ankit Reddy | 28 | Student | Bhopal | travel, art, reading
+35 | Priya Roy | 26 | Mechanical Engineer | Raipur | cycling, photography, fitness
+36 | Dev Singh | 35 | Student | Kochi | football, cycling, coding
+37 | Shruti Das | 22 | Mechanical Engineer | Pune | cycling, photography, coding
+38 | Muskan Chatterjee | 20 | Lawyer | Patna | music, trekking, photography
+39 | Ankit Yadav | 25 | Professor | Jaipur | fitness, art, gaming
+40 | Tanvi Chatterjee | 37 | Software Engineer | Mumbai | cricket, art, music
+41 | Ritika Verma | 37 | Software Engineer | Ahmedabad | reading, movies, fitness
+42 | Harsh Verma | 24 | Designer | Delhi | coding, photography, reading
+43 | Ritika Nair | 48 | Entrepreneur | Patna | cycling, coding, reading
+44 | Nikhil Pandey | 26 | Mechanical Engineer | Bengaluru | trekking, cricket, reading
+45 | Ritika Roy | 44 | Marketing Manager | Kochi | cycling, gaming, movies
+46 | Nandini Nair | 43 | Teacher | Kochi | football, travel, music
+47 | Simran Patel | 45 | Nurse | Delhi | football, gaming, coding
+48 | Ishaan Patel | 25 | Professor | Kochi | reading, chess, gaming
+49 | Manav Mishra | 45 | Mechanical Engineer | Ahmedabad | art, chess, travel
+50 | Muskan Mukherjee | 28 | Teacher | Patna | art, cricket, gaming
+51 | Anjali Menon | 47 | Software Engineer | Ahmedabad | cooking, travel, cycling
+52 | Anjali Nair | 46 | Entrepreneur | Jaipur | reading, photography, chess
+53 | Sneha Chatterjee | 47 | Data Scientist | Bengaluru | coding, trekking, travel
+54 | Rahul Agarwal | 32 | Lawyer | Hyderabad | cycling, cricket, chess
+55 | Nandini Singh | 28 | Lawyer | Raipur | fitness, gaming, trekking
+56 | Vihaan Gupta | 46 | Marketing Manager | Chennai | coding, cricket, photography
+57 | Karan Das | 25 | Civil Engineer | Hyderabad | coding, cricket, movies
+58 | Kavya Bose | 33 | Lawyer | Bhubaneswar | chess, reading, gaming
+59 | Arjun Nair | 39 | Marketing Manager | Mumbai | gaming, movies, travel
+60 | Pooja Bose | 28 | Software Engineer | Bhubaneswar | gaming, coding, fitness
+61 | Simran Agarwal | 49 | Nurse | Lucknow | trekking, art, cycling
+62 | Ishaan Mishra | 43 | Mechanical Engineer | Bengaluru | reading, gaming, cricket
+63 | Aarav Gupta | 50 | Mechanical Engineer | Kochi | reading, movies, football
+64 | Aman Menon | 41 | Bank Manager | Mumbai | art, photography, fitness
+65 | Aarav Mukherjee | 29 | Mechanical Engineer | Pune | reading, gaming, art
+66 | Isha Das | 29 | Marketing Manager | Delhi | travel, gaming, trekking
+67 | Isha Gupta | 50 | Designer | Raipur | art, music, movies
+68 | Shiv Agarwal | 38 | Student | Pune | fitness, cycling, coding
+69 | Shruti Roy | 29 | Student | Bengaluru | gaming, chess, movies
+70 | Karan Reddy | 39 | Mechanical Engineer | Chennai | cooking, football, cycling
+71 | Ankit Mishra | 41 | Data Scientist | Lucknow | cooking, chess, cycling
+72 | Sakshi Sharma | 43 | Teacher | Raipur | cricket, photography, fitness
+73 | Shruti Kulkarni | 41 | Mechanical Engineer | Bhopal | reading, cricket, chess
+74 | Nandini Sharma | 27 | Mechanical Engineer | Hyderabad | travel, chess, football
+75 | Rohan Reddy | 24 | Software Engineer | Kolkata | travel, cooking, movies
+76 | Shiv Chatterjee | 47 | Nurse | Mumbai | cooking, gaming, trekking
+77 | Vihaan Chatterjee | 38 | Data Scientist | Bhubaneswar | art, gaming, cooking
+78 | Diya Singh | 32 | Data Scientist | Delhi | trekking, art, coding
+79 | Sai Jain | 48 | Nurse | Ahmedabad | chess, cricket, football
+80 | Arjun Mishra | 33 | Data Scientist | Delhi | chess, art, fitness
+81 | Rahul Patel | 34 | Software Engineer | Lucknow | travel, cycling, cricket
+82 | Meera Mishra | 34 | Teacher | Patna | cooking, trekking, fitness
+83 | Ankit Mukherjee | 37 | Civil Engineer | Chennai | chess, cooking, movies
+84 | Sakshi Bose | 46 | Professor | Kochi | fitness, gaming, football
+85 | Kavya Roy | 34 | Entrepreneur | Delhi | art, cycling, cooking
+86 | Muskan Roy | 34 | Student | Patna | travel, cycling, trekking
+87 | Shiv Nair | 28 | Nurse | Patna | fitness, cooking, trekking
+88 | Sneha Yadav | 27 | Student | Jaipur | cricket, art, photography
+89 | Sakshi Yadav | 27 | Student | Chennai | reading, fitness, cricket
+90 | Rohan Chatterjee | 24 | Teacher | Bengaluru | gaming, art, music
+91 | Harsh Singh | 42 | Data Scientist | Mumbai | gaming, football, reading
+92 | Ananya Sharma | 37 | Accountant | Pune | coding, travel, gaming
+93 | Anjali Mishra | 32 | Entrepreneur | Patna | movies, art, coding
+94 | Harsh Pandey | 47 | Entrepreneur | Patna | movies, gaming, cooking
+95 | Harsh Sharma | 20 | Lawyer | Hyderabad | chess, gaming, cycling
+96 | Arjun Verma | 37 | Professor | Bhubaneswar | fitness, chess, movies
+97 | Aditya Kulkarni | 48 | Data Scientist | Jaipur | travel, photography, gaming
+98 | Arjun Agarwal | 35 | Software Engineer | Pune | reading, trekking, cycling
+99 | Manav Mukherjee | 45 | Designer | Bhubaneswar | music, cycling, cooking
+100 | Nandini Roy | 49 | Teacher | Bhopal | fitness, coding, gaming
+101 | Muskan Patel | 38 | Civil Engineer | Raipur | coding, cricket, trekking
+
+# Friendships Section
+1 -- 2
+1 -- 21
+1 -- 66
+2 -- 3
+2 -- 14
+2 -- 44
+2 -- 71
+2 -- 72
+2 -- 91
+3 -- 4
+3 -- 12
+3 -- 26
+3 -- 96
+3 -- 98
+4 -- 5
+4 -- 12
+4 -- 32
+4 -- 44
+4 -- 75
+4 -- 81
+5 -- 6
+5 -- 30
+5 -- 71
+6 -- 7
+6 -- 36
+6 -- 56
+6 -- 74
+6 -- 97
+6 -- 101
+7 -- 8
+7 -- 20
+7 -- 24
+7 -- 25
+7 -- 27
+7 -- 34
+7 -- 70
+7 -- 71
+8 -- 9
+8 -- 10
+8 -- 79
+9 -- 10
+9 -- 15
+9 -- 48
+9 -- 84
+10 -- 11
+10 -- 26
+10 -- 59
+10 -- 71
+10 -- 74
+11 -- 12
+11 -- 21
+11 -- 31
+11 -- 39
+11 -- 61
+11 -- 77
+12 -- 13
+12 -- 36
+12 -- 53
+12 -- 59
+12 -- 63
+13 -- 14
+13 -- 37
+13 -- 95
+14 -- 15
+14 -- 21
+14 -- 40
+14 -- 56
+14 -- 90
+15 -- 16
+15 -- 29
+15 -- 42
+15 -- 55
+15 -- 73
+15 -- 92
+16 -- 17
+16 -- 32
+16 -- 57
+16 -- 60
+16 -- 63
+16 -- 73
+16 -- 93
+16 -- 96
+17 -- 18
+17 -- 31
+17 -- 37
+17 -- 69
+17 -- 82
+18 -- 19
+18 -- 55
+19 -- 20
+19 -- 35
+20 -- 21
+20 -- 56
+20 -- 73
+20 -- 80
+20 -- 83
+21 -- 22
+21 -- 91
+21 -- 100
+22 -- 23
+22 -- 40
+22 -- 78
+23 -- 24
+23 -- 31
+23 -- 39
+23 -- 61
+23 -- 94
+24 -- 25
+24 -- 60
+24 -- 63
+24 -- 75
+24 -- 89
+25 -- 26
+25 -- 28
+25 -- 38
+25 -- 41
+25 -- 67
+26 -- 27
+26 -- 85
+27 -- 28
+27 -- 98
+28 -- 29
+28 -- 46
+28 -- 59
+28 -- 60
+28 -- 81
+29 -- 30
+29 -- 38
+29 -- 45
+29 -- 70
+29 -- 100
+30 -- 31
+30 -- 33
+30 -- 47
+30 -- 87
+30 -- 88
+31 -- 32
+31 -- 78
+31 -- 98
+32 -- 33
+32 -- 40
+32 -- 42
+32 -- 58
+32 -- 81
+33 -- 34
+33 -- 41
+33 -- 54
+33 -- 62
+33 -- 78
+33 -- 90
+34 -- 35
+34 -- 44
+34 -- 85
+34 -- 101
+35 -- 36
+35 -- 40
+35 -- 52
+35 -- 71
+35 -- 76
+35 -- 79
+35 -- 87
+36 -- 37
+36 -- 57
+36 -- 77
+36 -- 90
+36 -- 93
+36 -- 97
+37 -- 38
+37 -- 73
+37 -- 74
+37 -- 85
+37 -- 90
+37 -- 91
+38 -- 39
+38 -- 61
+38 -- 90
+39 -- 40
+39 -- 76
+39 -- 90
+39 -- 99
+40 -- 41
+40 -- 55
+40 -- 71
+40 -- 74
+41 -- 42
+42 -- 43
+42 -- 44
+42 -- 49
+42 -- 64
+42 -- 86
+42 -- 95
+43 -- 44
+43 -- 46
+43 -- 53
+44 -- 45
+44 -- 57
+45 -- 46
+45 -- 55
+45 -- 61
+45 -- 69
+46 -- 47
+47 -- 48
+47 -- 67
+47 -- 82
+48 -- 49
+48 -- 61
+48 -- 99
+49 -- 50
+49 -- 67
+49 -- 86
+49 -- 87
+49 -- 98
+50 -- 51
+51 -- 52
+51 -- 92
+52 -- 53
+52 -- 63
+52 -- 89
+52 -- 98
+52 -- 99
+53 -- 54
+53 -- 58
+53 -- 60
+53 -- 93
+54 -- 55
+54 -- 63
+54 -- 78
+55 -- 56
+55 -- 85
+56 -- 57
+56 -- 82
+56 -- 94
+57 -- 58
+57 -- 64
+57 -- 90
+57 -- 98
+58 -- 59
+58 -- 63
+59 -- 60
+59 -- 90
+59 -- 91
+60 -- 61
+60 -- 62
+60 -- 89
+60 -- 97
+61 -- 62
+61 -- 86
+61 -- 89
+62 -- 63
+62 -- 95
+63 -- 64
+63 -- 72
+63 -- 97
+64 -- 65
+64 -- 81
+64 -- 89
+64 -- 92
+65 -- 66
+65 -- 70
+65 -- 83
+66 -- 67
+67 -- 68
+67 -- 84
+68 -- 69
+68 -- 71
+68 -- 77
+69 -- 70
+69 -- 98
+69 -- 100
+70 -- 71
+70 -- 85
+71 -- 72
+71 -- 96
+72 -- 73
+72 -- 98
+73 -- 74
+73 -- 79
+73 -- 80
+74 -- 75
+74 -- 76
+75 -- 76
+75 -- 85
+76 -- 77
+76 -- 81
+76 -- 89
+76 -- 98
+77 -- 78
+77 -- 80
+77 -- 88
+77 -- 89
+77 -- 96
+78 -- 79
+78 -- 96
+79 -- 80
+80 -- 81
+80 -- 97
+81 -- 82
+81 -- 88
+82 -- 83
+83 -- 84
+83 -- 92
+84 -- 85
+84 -- 100
+85 -- 86
+86 -- 87
+87 -- 88
+88 -- 89
+89 -- 90
+90 -- 91
+91 -- 92
+92 -- 93
+93 -- 94
+94 -- 95
+95 -- 96
+96 -- 97
+97 -- 98
+98 -- 99
+99 -- 100
+100 -- 101
+101 -- 1

@@ -1,0 +1,115 @@
+# =====================================================================
+# SYNCSPHERE SOCIAL NETWORK SAMPLE DATASET
+# =====================================================================
+#
+# Profile Format:
+# ID | Name | Age | Occupation | Location | Interests (comma-separated)
+#
+# Friendship Format:
+# ID1 -- ID2
+#
+# Lines starting with '#' and empty lines are ignored.
+
+# Profiles Section
+# ---------------------------------------------------------------------
+# ID | Name | Age | Occupation | Location | Interests
+
+1 | Alice Smith | 28 | Software Engineer | San Francisco | coding, hiking, photography
+2 | Bob Jones | 32 | Product Manager | San Francisco | hiking, cooking, travel
+3 | Charlie Brown | 24 | UX Designer | New York | design, photography, music
+4 | Diana Prince | 30 | Data Scientist | Seattle | coding, reading, yoga
+5 | Ethan Wright | 29 | Marketing Lead | Boston | travel, running, music
+6 | Fiona Gallagher | 27 | Nurse | Boston | running, reading, cooking
+7 | George Miller | 35 | Chef | New York | cooking, wine, travel
+8 | Hannah Abbott | 26 | Writer | Seattle | reading, writing, yoga
+9 | Ian Malcolm | 45 | Mathematician | San Francisco | coding, reading, chess
+10 | Julia Roberts | 31 | Actress | New York | design, travel, yoga
+11 | Kevin Hart | 38 | Comedian | San Francisco | coding, gaming, photography
+12 | Laura Croft | 28 | Archaeologist | Chicago | gaming, history, travel
+13 | Mike Tyson | 54 | Boxing Coach | Chicago | fitness, chess, running
+14 | Nina Simone | 41 | Musician | London | art, travel, photography
+15 | Oscar Wilde | 39 | Playwright | London | writing, gaming, art
+16 | Peter Parker | 23 | Photographer | New York | photography, gaming, coding
+17 | Rachel Green | 29 | Fashion Designer | Los Angeles | fashion, travel, shopping
+18 | Steve Rogers | 34 | Military Officer | Washington | fitness, history, leadership
+19 | Tony Stark | 40 | Entrepreneur | Malibu | AI, robotics, coding
+20 | Bruce Wayne | 39 | Businessman | Gotham | business, fitness, technology
+21 | Natasha Romanoff | 33 | Intelligence Officer | Washington | fitness, travel, martial arts
+22 | Clark Kent | 35 | Journalist | Metropolis | writing, photography, travel
+23 | Barry Allen | 27 | Forensic Scientist | Central City | science, gaming, running
+24 | Wanda Maximoff | 30 | Researcher | Sokovia | AI, reading, meditation
+25 | Scott Lang | 36 | Electronics Technician | San Diego | gadgets, robotics, gaming
+26 | Monica Geller | 31 | Chef | New York | cooking, baking, fitness
+27 | Ross Geller | 33 | Paleontologist | New York | history, reading, science
+28 | Chandler Bing | 32 | IT Manager | New York | coding, gaming, comedy
+29 | Joey Tribbiani | 31 | Actor | Los Angeles | acting, fitness, travel
+30 | Emma Watson | 34 | Author | London | reading, writing, education
+
+# Friendships Section
+# ---------------------------------------------------------------------
+# ID1 -- ID2
+
+1 -- 2
+1 -- 9
+1 -- 11
+1 -- 16
+2 -- 11
+2 -- 14
+2 -- 17
+3 -- 7
+3 -- 10
+3 -- 16
+3 -- 22
+4 -- 8
+4 -- 9
+4 -- 24
+5 -- 6
+5 -- 7
+5 -- 17
+5 -- 29
+6 -- 8
+6 -- 26
+7 -- 10
+7 -- 26
+8 -- 9
+8 -- 24
+9 -- 11
+9 -- 13
+9 -- 19
+10 -- 17
+11 -- 12
+11 -- 19
+11 -- 28
+12 -- 13
+12 -- 15
+12 -- 25
+13 -- 18
+13 -- 20
+14 -- 15
+14 -- 30
+15 -- 30
+16 -- 19
+16 -- 23
+17 -- 29
+17 -- 22
+18 -- 20
+18 -- 21
+18 -- 27
+19 -- 20
+19 -- 24
+19 -- 25
+20 -- 21
+20 -- 25
+21 -- 22
+21 -- 29
+22 -- 30
+23 -- 24
+23 -- 28
+23 -- 27
+24 -- 25
+25 -- 28
+26 -- 27
+26 -- 28
+27 -- 30
+28 -- 29
+29 -- 30
