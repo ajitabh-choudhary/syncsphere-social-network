@@ -255,14 +255,7 @@ def parse_dataset_text(text):
         if not line or line.startswith('#'):
             continue
             
-        if '--' in line:
-            parts = line.split('--')
-            if len(parts) == 2:
-                id1 = parts[0].strip()
-                id2 = parts[1].strip()
-                if id1 and id2:
-                    friendships.append((id1, id2))
-        elif '|' in line:
+        if '|' in line:
             parts = line.split('|')
             if len(parts) >= 2:
                 uid = parts[0].strip()
@@ -285,12 +278,43 @@ def parse_dataset_text(text):
                         'interests': interests,
                         'friends': set()
                     }
-                    
+        else:
+            # Check for relationship row using common separators
+            for sep in ['--', '->', ',', '-']:
+                if sep in line:
+                    parts = line.split(sep)
+                    if len(parts) == 2:
+                        id1 = parts[0].strip()
+                        id2 = parts[1].strip()
+                        if id1 and id2 and ' ' not in id1 and ' ' not in id2:
+                            friendships.append((id1, id2))
+                            break
+                            
     for id1, id2 in friendships:
-        if id1 in users and id2 in users:
-            users[id1]['friends'].add(id2)
-            users[id2]['friends'].add(id1)
-            
+        # Ensure placeholder nodes exist if profile details are missing
+        if id1 not in users:
+            users[id1] = {
+                'id': id1,
+                'name': f"User {id1} (No Profile Data)",
+                'age': 30,
+                'occupation': 'Unknown',
+                'location': 'Unknown',
+                'interests': [],
+                'friends': set()
+            }
+        if id2 not in users:
+            users[id2] = {
+                'id': id2,
+                'name': f"User {id2} (No Profile Data)",
+                'age': 30,
+                'occupation': 'Unknown',
+                'location': 'Unknown',
+                'interests': [],
+                'friends': set()
+            }
+        users[id1]['friends'].add(id2)
+        users[id2]['friends'].add(id1)
+        
     return users
 
 def get_nx_graph(users):
@@ -376,11 +400,20 @@ with st.sidebar:
     # Upload text dataset
     uploaded_file = st.file_uploader("Upload Profile & Friendship .txt dataset", type=["txt"])
     if uploaded_file is not None:
-        file_content = uploaded_file.read().decode("utf-8")
-        st.session_state.users = parse_dataset_text(file_content)
-        st.session_state.selected_user_id = None
-        st.session_state.highlighted_path = None
-        st.success(f"Parsed {len(st.session_state.users)} profiles successfully!")
+        file_bytes = uploaded_file.getvalue()
+        file_hash = hash(file_bytes)
+        if 'loaded_file_hash' not in st.session_state or st.session_state.loaded_file_hash != file_hash:
+            st.session_state.loaded_file_hash = file_hash
+            file_content = file_bytes.decode("utf-8")
+            st.session_state.users = parse_dataset_text(file_content)
+            st.session_state.selected_user_id = None
+            st.session_state.highlighted_path = None
+            # Clear selectbox states to prevent NodeNotFound trace issues
+            if 'path_a' in st.session_state:
+                del st.session_state.path_a
+            if 'path_b' in st.session_state:
+                del st.session_state.path_b
+            st.success(f"Parsed {len(st.session_state.users)} profiles successfully!")
         
     # Quick load sample network button
     col1, col2 = st.columns([1, 1])
@@ -389,6 +422,8 @@ with st.sidebar:
             st.session_state.users = parse_dataset_text(SAMPLE_DATASET)
             st.session_state.selected_user_id = None
             st.session_state.highlighted_path = None
+            if 'loaded_file_hash' in st.session_state:
+                del st.session_state.loaded_file_hash
             st.success("Sample network loaded!")
     with col2:
         # Download Template Format
@@ -598,6 +633,12 @@ else:
                 except nx.NetworkNoPath:
                     st.session_state.highlighted_path = None
                     st.warning("These users belong to isolated network islands and are disconnected.")
+                except nx.NodeNotFound:
+                    st.session_state.highlighted_path = None
+                    st.error("One of the selected users could not be found in the current network.")
+                except Exception as e:
+                    st.session_state.highlighted_path = None
+                    st.error(f"Error calculating connection path: {e}")
             st.rerun()
             
         # Print path findings
